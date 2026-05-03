@@ -1,0 +1,14 @@
+{
+  "name": "Remix: Dong Van Travel AI - Trợ lý Du lịch Cao nguyên đá",
+  "description": "Trợ lý AI chuyên nghiệp tư vấn du lịch Đồng Văn, hỗ trợ đặt bàn nhà hàng CND và quản lý marketing vùng.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Chat",
+    "Tourism Consulting",
+    "Restaurant Management"
+  ]
+}
